@@ -1,25 +1,60 @@
-# Byte-compiled / cache files
+# Python
 __pycache__/
 *.py[cod]
-*.pyo
-
-# Virtual environment
+*$py.class
+*.so
+.Python
+env/
 venv/
 ENV/
-.venv/
-env/
-env.bak/
-
-# Distribution / packaging
-*.egg-info/
-dist/
 build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
 
-# Logs
-*.log
+# Environment
+.env
+.venv
 
-# OS / IDE files
-.DS_Store
-Thumbs.db
+# ChromaDB
+chroma_db/
+*.db
+*.sqlite3
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# IDEs
 .vscode/
 .idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
+
+# Temporary files
+temp_upload.pdf
+*.tmp
+*.log
+
+# Exported data
+chunks_export.json
+rag_results.json
